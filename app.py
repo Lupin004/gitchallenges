@@ -1,4 +1,4 @@
-marks = 90
+marks = 100
 lab = 90
 if marks >= 60:
     print("Pass")
