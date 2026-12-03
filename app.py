@@ -7,4 +7,4 @@ if marks >= 60:
     else:
         print("Not Elegible[D[D[D[D[i[C[C[C[C[C For 1st Grade")
 else:
-    print("Fail")
+    print("Fai")
